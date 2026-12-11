@@ -36,7 +36,6 @@ Here are some ideas to get you started:
 
 ### 🗄️ Database
 
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
