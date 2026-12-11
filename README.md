@@ -16,12 +16,12 @@ Here are some ideas to get you started:
 
 # 🌙 moon044
 
-**Information Security & Development**
+**Information Security | Security Governance & Consulting**
 
 ```text
-- 정보보안 및 소프트웨어 개발
-- AI Security & LLM Red Teaming
-- 취약점 분석 및 시스템 보안에 관심
+- 정보보호 관리체계(ISMS-P) 및 보안 정책에 관심
+- 정보보호 거버넌스 및 위험관리 역량 강화
+- 기술적 이해를 바탕으로 체계적인 정보보호 관리 지향
 ```
 
 ## 🛠️ Tech Stack
@@ -40,7 +40,6 @@ Here are some ideas to get you started:
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
 ### 🐧 OS & Environment
 
