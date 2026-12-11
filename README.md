@@ -19,9 +19,8 @@ Here are some ideas to get you started:
 **Information Security | Security Governance & Consulting**
 
 ```text
-- 정보보호 관리체계(ISMS-P) 및 보안 정책에 관심
+- 정보보호 관리체계(ISMS-P) 및 보안 정책
 - 정보보호 거버넌스 및 위험관리 역량 강화
-- 기술적 이해를 바탕으로 체계적인 정보보호 관리 지향
 ```
 
 ## 🛠️ Tech Stack
