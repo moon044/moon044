@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-# 🌙 moon044
+# 🌙 김미래
 
 **Information Security | Security Governance & Consulting**
 
@@ -43,6 +43,7 @@ Here are some ideas to get you started:
 | :--- | :--- | :--- |
 | 프로젝트명 | 프로젝트 소개 | 사용 기술 |
 -->
+<!--
 
 ## 📊 GitHub Stats
 
@@ -52,3 +53,4 @@ Here are some ideas to get you started:
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=moon044&layout=compact&theme=github_dark&hide_border=true" width="39%" />
 
 </div>
+-->
